@@ -15,9 +15,9 @@ Here are some ideas to get you started:
 
 ## I'm currently developing on 
 
-# Multi-Headed-Chromium-Destroyer
+Multi-Headed-Chromium-Destroyer
 
 
 ## I'm currently vibing on
 
-# glowing_embers_new
+glowing_embers_new
